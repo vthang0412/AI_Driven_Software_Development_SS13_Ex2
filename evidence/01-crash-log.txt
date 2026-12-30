@@ -1,0 +1,15 @@
+﻿PS C:\...\ex02\app> npm run server
+> meeting-room-booking@ start
+> node server/index.js
+
+App listening on port 5191
+<anonymous_script>:1
+{bad
+ ^
+
+SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+    at JSON.parse (<anonymous>)
+    at Server.<anonymous> (file:///C:/Users/Admin/Downloads/homework-session-13-bank/ex02/app/server/index.js:110:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+Node.js v24.18.0

@@ -1,0 +1,5 @@
+﻿name,method,path,body,status,response,serverAlive
+bad-json,POST,/api/bookings,{bad,NO_RESPONSE,"The underlying connection was closed: An unexpected error occurred on a receive.","NO (timeout/connection failed) - server crashed after first bad request"
+empty-body,POST,/api/bookings,(empty),NO_RESPONSE,"The operation has timed out","NO (server already crashed)"
+null,POST,/api/bookings,null,NO_RESPONSE,"The operation has timed out","NO (server already crashed)"
+missing-fields,POST,/api/bookings,{"roomId":1},NO_RESPONSE,"The operation has timed out","NO (server already crashed)"

@@ -1,0 +1,25 @@
+﻿PS C:\...\ex02\app> npm test
+
+> meeting-room-booking@ test
+> node --test
+
+...
+✔ Booking API malformed input does not crash server (406.0485ms)
+ℹ tests 34
+ℹ suites 4
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1349.9795
+
+(After tightening cancel scope validation + reschedule malformed cases:)
+ℹ tests 38
+ℹ suites 4
+ℹ pass 38
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1474.0493
