@@ -6,5 +6,5 @@
   {"name":"huy-lich-sai-dang","method":"PATCH","path":"/api/bookings/1/cancel","body":"{bad","status":400,"response":"{\"error\":\"Dữ liệu không hợp lệ\"}","serverAlive":"YES (200)"},
   {"name":"huy-lich-de-trong","method":"PATCH","path":"/api/bookings/1/cancel","body":"","status":400,"response":"{\"error\":\"Dữ liệu không hợp lệ\"}","serverAlive":"YES (200)"},
   {"name":"huy-lich-null","method":"POST","path":"/api/bookings/1/cancel","body":"null","status":400,"response":"{\"error\":\"Dữ liệu không hợp lệ\"}","serverAlive":"YES (200)"},
-  {"name":"huy-lich-thieu-truong","method":"POST","path":"/api/bookings/1/cancel","body":"{\"foo\":1}","status":200,"response":"{\"ok\":true,\"id\":1,\"status\":\"cancelled\",\"cancelledIds\":[1]}","serverAlive":"YES (200)"}
+  {"name":"huy-lich-thieu-truong","method":"POST","path":"/api/bookings/1/cancel","body":"{\"foo\":1}","status":400,"response":"{\"error\":\"Dữ liệu không hợp lệ\"}","serverAlive":"YES (200)"}
 ]
